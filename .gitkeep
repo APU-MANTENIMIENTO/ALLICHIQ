@@ -1,0 +1,4 @@
+supabase/migrations/
+data/sample/
+docs/
+src/
