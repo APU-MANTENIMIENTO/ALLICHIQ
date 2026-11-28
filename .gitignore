@@ -1,13 +1,11 @@
-# ---- Node / Vite (frontend) ----
+# Dependencias Michael Jurado
 node_modules/
 dist/
 build/
 .vite/
 *.local
-npm-debug.log*
-pnpm-debug.log*
 
-# ---- Secretos y entorno (CRÍTICO) ----
+# Secretos (CRÍTICO)
 .env
 .env.*
 !.env.example
@@ -17,30 +15,19 @@ service_role*.json
 supabase/.temp/
 supabase/.branches/
 
-# ---- Python (carga de CSV / reportes) ----
-__pycache__/
-*.py[cod]
-.venv/
-venv/
-.ipynb_checkpoints/
-
-# ---- Datos operativos reales (no versionar) ----
+# Datos reales de la faena (no versionar)
 data/raw/
 data/private/
 exports/
 *.xlsx
-*.db
-*.sqlite
 !data/sample/*.csv
 
-# ---- SO / IDE ----
+# SO / IDE / logs
 .DS_Store
 Thumbs.db
 .vscode/*
 !.vscode/extensions.json
 .idea/
-
-# ---- Logs ----
 logs/
 *.log
 coverage/
